@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo{
+    display : inline-block;
+    background-color: yellow;
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.travel{
+    display: inline-block;
+    background-color: red;    
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.location{
+    display: inline-block;
+    margin-left: 70%;
+}
+.middle input{
+    width: 80%;
+    outline: none;
+    padding: 10px;
+    border: 2px solid dodgeblue;
+    border-radius: 8px;
+}
+.bottom .box{
+    display: inline-block;
+    width: 70px;
+    height: 30px;
+    background-color: slateblue;
+}
+#hero img{
+    width: 300px;
+    height: 200px;
+     border-radius: 8px;
+    
+
+}
+.image{
+    display: inline-block;
+}
+#recommendation{
+    background-color: yellowgreen;
+}
+.item{
+    display: inline-block;
+   
+}
+.footer{
+    background-color: black;
+    color: white;
+   
+}
+.description,.about,.help{
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 15%;
+}
+.copy{
+    text-align: center;
+    Color: rgb(205,204,204);
+
+}
